@@ -1,0 +1,6 @@
+# Give your module a name
+name: zmk-keyboard-totem
+build:
+  settings:
+    # Folder containing a "boards" folder (. = root)
+    board_root: .
