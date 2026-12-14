@@ -6,6 +6,14 @@
 
 #include "totem.dtsi"
 
+&kscan0 {
+    status = "disabled";
+};
+
+&default_layout {
+    kscan = <&mock_kscan>;
+};
+
 / {
     chosen {
         zmk,kscan = &mock_kscan;
